@@ -11,9 +11,12 @@ updates:
       interval: weekly
     # adb-shell and androidtvremote2: the test pins follow the versions Home Assistant core
     # pins (manifest.json only sets minimums); bump them together with core.
+    # habluetooth: the test harness patches its internals, so the pin must also match core;
+    # bump it together with pytest-homeassistant-custom-component.
     ignore:
       - dependency-name: adb-shell
       - dependency-name: androidtvremote2
+      - dependency-name: habluetooth
 
   - package-ecosystem: npm
     directory: /card

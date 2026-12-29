@@ -6,6 +6,9 @@
 # hassfest demands for packages Home Assistant core also uses); CI tests the versions core
 # pins today:
 pytest-homeassistant-custom-component==0.13.375
+# habluetooth: the test harness patches its internals, so it must match the version Home
+# Assistant core pins (package_constraints.txt); bump it together with the line above.
+habluetooth==7.1.2
 adb-shell[async]==0.4.4
 androidtvremote2==0.3.3
 ruff==0.17.6
